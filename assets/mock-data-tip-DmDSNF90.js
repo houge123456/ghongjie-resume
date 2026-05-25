@@ -1,0 +1,1 @@
+import{_ as t,o as s,c,M as r,v as a}from"./index-CPbWqJF8.js";const n={},_={class:"c-mock-tip"};function d(o,e){return s(),c("div",_,[r(o.$slots,"default",{},()=>[e[0]||(e[0]=a("数据来源：mockjs 模拟数据",-1))],!0)])}const i=t(n,[["render",d],["__scopeId","data-v-24b46e91"]]);export{i as m};
